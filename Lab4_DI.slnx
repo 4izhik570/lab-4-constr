@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/ApplicationCore/">
+    <Project Path="Clinic.DomainModel/Clinic.DomainModel.csproj" Id="d342c053-421e-468c-9c72-ca8430f2905f" />
+    <Project Path="Clinic.Interfaces/Clinic.Interfaces.csproj" Id="82649f4c-f55a-4a1f-b162-152bdfa96bd8" />
+  </Folder>
+  <Project Path="Clinic.BLL/Clinic.BLL.csproj" />
+  <Project Path="Clinic.DAL/Clinic.DAL.csproj" />
+  <Project Path="Clinic.PL/Clinic.PL.csproj" />
+</Solution>

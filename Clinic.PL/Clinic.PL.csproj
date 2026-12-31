@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Ninject" Version="3.3.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Clinic.BLL\Clinic.BLL.csproj" />
+    <ProjectReference Include="..\Clinic.DAL\Clinic.DAL.csproj" />
+    <ProjectReference Include="..\Clinic.Interfaces\Clinic.Interfaces.csproj" />
+  </ItemGroup>
+
+</Project>
