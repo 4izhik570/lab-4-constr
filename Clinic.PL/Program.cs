@@ -1,6 +1,7 @@
 using Clinic.Interfaces.Services;
 using Clinic.PL.Util;
 using Ninject;
+using System.Configuration;
 
 namespace Clinic.PL
 {
@@ -9,9 +10,10 @@ namespace Clinic.PL
         [STAThread]
         static void Main()
         {
+            string _conn = System.Configuration.ConfigurationManager.ConnectionStrings["MyConnection"].ConnectionString;
             var kernel = new StandardKernel(
                 new NinjectRegistrations(),
-                new ReposModule("Host=localhost;Port=5432;Database=kozyrevLabs;Username=postgres;Password=admin")
+                new ReposModule(_conn)
             );
 
             IPatientService patientService = kernel.Get<IPatientService>();
